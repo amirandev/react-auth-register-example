@@ -1,0 +1,14 @@
+#root{
+    width: 100%;
+}
+
+
+.alert-element{
+    background-color: royalblue;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+    color: #fff;
+}

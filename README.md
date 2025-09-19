@@ -1,1 +1,1 @@
-# react-auth-register-example
+# react-auth-example
